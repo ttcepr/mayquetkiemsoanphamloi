@@ -1,0 +1,6 @@
+{
+  "name": "Máy Quét Kiểm Sản Phẩm Lỗi",
+  "description": "Hệ thống kiểm tra lỗi sản phẩm thời gian thực, so sánh ảnh mẫu với camera giám sát và định vị vị trí lỗi bằng AI.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

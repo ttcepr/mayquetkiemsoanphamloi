@@ -11,6 +11,9 @@ export interface DefectItem {
   description: string;
   severity: "low" | "medium" | "high";
   confidence?: number;
+  category?: "text" | "logo" | "barcode" | "vector";
+  readout?: string;
+  grade?: "A" | "B" | "C" | "D" | "F";
 }
 
 export type InspectionMode = "local-cv" | "ai-gemini";
@@ -36,6 +39,7 @@ export interface DemoPreset {
   heightMm?: number; // Kích thước mm thực tế cao
   aspectRatioLabel?: string; // Tỷ lệ vàng ví dụ "3:2" "1:1"
   aspectRatioDecimal?: number; // Số decimal để ép kích thước camera frame
+  layoutMode?: "1x1" | "1x2_horizontal" | "2x1_vertical";
 }
 
 export interface SavedResult {
